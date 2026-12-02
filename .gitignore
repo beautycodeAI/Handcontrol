@@ -1,2 +1,39 @@
-*.agdai
-**/MAlonzo/**
+# macOS
+
+.DS_Store
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# IDE / Editor files
+
+.vscode/
+.idea/
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# MediaPipe model
+
+hand_landmarker.task
+
+# Temporary files
+
+*.tmp
+*.temp
